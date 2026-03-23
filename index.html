@@ -1,26 +1,44 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>to do list </title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
-    <div class="container">
-        <div class="'todo-app">
-            <h1 > Dimeji to do list </h1>
-            <form class="input-area">
-                <input type="text" id="task-input" placeholder="add new task..">
-                <button type="submit" id="add-task-btn"><i class="fa-solid fa-plus"></i></button>
-            </form>
-            <div class="todos-container">
-                <ul id="task-list"></ul>
-                <img class="empty-image" src="./images/empty.svg"alt="empty">
-            </div>
-        </div>
+
+  <div class="app-container">
+    <h2>My Tasks</h2>
+
+    <!-- PROGRESS + ADD TASK -->
+    <div class="progress-container">
+      <div class="progress-bar-wrapper">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <div id="progress-text" class="progress-text">
+        0 of 0 tasks completed
+      </div>
+
+      <!-- ADD NEW TASK (INSIDE PROGRESS CONTAINER) -->
+      <div class="add-task-container">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add new task..."
+        />
+        <button id="add-task-btn">Add Task</button>
+      </div>
     </div>
+
+    <!-- TASKS DISPLAY BELOW INPUT -->
+    <div class="todos-container">
+      <ul id="task-list"></ul>
+    </div>
+  </div>
+
+  <!-- Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script src="script.js"></script>
 </body>
-<script src="node.js"></script>
 </html>
